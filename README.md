@@ -7,7 +7,7 @@ Il ne contient **aucune donnée personnelle** : seulement des listes de produits
   - `index.json` : les dates disponibles ;
   - `AAAA-MM-JJ.json` : la sélection d'un jour ;
   - `latest.json` : la dernière sélection.
-- `app/version.json` : la dernière version de l'application Windows (le paquet est publié dans les *Releases* de ce dépôt,
+- `app/version.json` : la dernière version de l'application Windows (le paquet est dans `app/`,
   avec son empreinte SHA-256, vérifiée avant installation).
 
 Les prix SHEIN changent souvent et n'incluent pas la livraison. Les prix Vinted conseillés sont tirés des prix demandés
