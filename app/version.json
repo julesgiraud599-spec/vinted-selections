@@ -1,6 +1,6 @@
 {
- "version": "2026.12.23.1",
- "zip_url": "https://raw.githubusercontent.com/julesgiraud599-spec/vinted-selections/main/app/VintedManager-2026.12.23.1.zip",
- "sha256": "9c9e1fd2514c07f4ec006c908c2610b20362fc0b57688ba7a69e6cde51c67d26",
- "notes": "Selection du jour automatique et mises a jour sans telechargement."
+ "version": "2026.12.23.2",
+ "zip_url": "https://raw.githubusercontent.com/julesgiraud599-spec/vinted-selections/main/app/VintedManager-2026.12.23.2.zip",
+ "sha256": "e7162c38a8150b658f017c2045a5dd1696687b6089dfa8c38539133788aff07a",
+ "notes": "Nouvel espace : Createur de fiches produits IA."
 }
